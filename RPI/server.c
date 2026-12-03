@@ -673,7 +673,7 @@ err:
 }
 
 static bool handle_api_install(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
@@ -727,7 +727,7 @@ err:
 }
 
 static bool handle_api_uninstall_game(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
@@ -784,7 +784,7 @@ err:
 }
 
 static bool handle_api_uninstall_ac(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
@@ -841,7 +841,7 @@ err:
 }
 
 static bool handle_api_uninstall_patch(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
@@ -898,7 +898,7 @@ err:
 }
 
 static bool handle_api_uninstall_theme(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
@@ -955,7 +955,7 @@ err:
 }
 
 static bool handle_api_is_exists(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
@@ -1021,7 +1021,7 @@ err:
 }
 
 static bool handle_api_start_task(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
@@ -1081,7 +1081,7 @@ err:
 }
 
 static bool handle_api_stop_task(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
@@ -1141,7 +1141,7 @@ err:
 }
 
 static bool handle_api_pause_task(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
@@ -1201,7 +1201,7 @@ err:
 }
 
 static bool handle_api_resume_task(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
@@ -1261,7 +1261,7 @@ err:
 }
 
 static bool handle_api_unregister_task(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
@@ -1321,7 +1321,7 @@ err:
 }
 
 static bool handle_api_get_task_progress(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
@@ -1387,7 +1387,7 @@ err:
 }
 
 static bool handle_api_find_task(sb_Stream* s, const char* method, const char* path, char* in_data, size_t in_size) {
-	static json_t* pool = NULL;
+	json_t* pool = NULL;
 	const size_t pool_size = 256;
 	const json_t* root;
 	const json_t* field;
