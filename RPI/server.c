@@ -268,6 +268,11 @@ bad_request:
 
 	(*handler)(st, method, path, data, sizeof(data));
 
+	/* sb_get_query_data() mallocs its result */
+	if (data && strcmp(method, "GET") == 0) {
+		free(data);
+	}
+
 	ret = SB_RES_OK;
 
 done:
